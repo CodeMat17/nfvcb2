@@ -62,7 +62,7 @@ export function Footer() {
                 <ul className="mt-5 space-y-3">
                   {col.links.map((link) => (
                     <li key={link.href}>
-                      <Link
+                      <Link prefetch={false}
                         href={link.href}
                         className="text-sm text-muted-foreground transition-colors hover:text-primary"
                       >
@@ -82,7 +82,7 @@ export function Footer() {
           </p>
           <div className="mt-4 flex flex-wrap gap-2.5">
             {ratings.map((r) => (
-              <Link
+              <Link prefetch={false}
                 key={r.code}
                 href="/classification"
                 title={r.label}

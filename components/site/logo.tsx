@@ -13,6 +13,7 @@ export function Mark({ className }: { className?: string }) {
     >
       <Image
         src="/logo.webp"
+        unoptimized
         alt=""
         fill
         sizes="64px"
@@ -25,7 +26,7 @@ export function Mark({ className }: { className?: string }) {
 
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <Link href="/" className="group flex items-center gap-3" aria-label="NFVCB home">
+    <Link prefetch={false} href="/" className="group flex items-center gap-3" aria-label="NFVCB home">
       <Mark className="transition-transform duration-500 group-hover:scale-105" />
       <span className="flex flex-col leading-none">
         <span className="font-heading text-[20px] font-bold tracking-tight text-foreground">

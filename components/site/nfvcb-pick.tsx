@@ -61,6 +61,7 @@ export function NfvcbPick({ pick }: { pick: Pick }) {
                   <div className='grid size-full place-items-center'>
                     <Image
                       src='/logo.webp'
+                      unoptimized
                       alt=''
                       width={96}
                       height={96}

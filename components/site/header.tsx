@@ -70,7 +70,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
 
           {/* Desktop nav */}
           <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
-            <Link
+            <Link prefetch={false}
               href="/"
               aria-current={pathname === "/" ? "page" : undefined}
               className={cn(
@@ -95,7 +95,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
                   className="group/nav relative"
                   onMouseLeave={() => dismissed && setDismissedGroup(null)}
                 >
-                  <Link
+                  <Link prefetch={false}
                     href={group.href}
                     onClick={dismiss}
                     className={cn(
@@ -123,7 +123,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
                   >
                     <div className="overflow-hidden bg-background rounded-2xl border border-border p-2 shadow-2xl shadow-[color:var(--shadow-tint)]">
                       {group.links.map((link) => (
-                        <Link
+                        <Link prefetch={false}
                           key={link.href}
                           href={link.href}
                           onClick={dismiss}
@@ -143,7 +143,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
               );
             })}
             {event && (
-              <Link
+              <Link prefetch={false}
                 href={event.href}
                 aria-current={pathname === event.href ? "page" : undefined}
                 className={cn(
@@ -162,7 +162,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
 
           <div className="flex items-center gap-2">
             <ThemeToggle />
-            <Link
+            <Link prefetch={false}
               href="/services/licensing"
               className="hidden h-10 items-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:brightness-110 active:scale-95 sm:inline-flex"
             >
@@ -226,7 +226,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
           <div className="flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain">
           <nav aria-label="Mobile" className="flex-1 px-4 py-5">
             <div className="border-b border-border">
-              <Link
+              <Link prefetch={false}
                 href="/"
                 onClick={() => setOpen(false)}
                 aria-current={pathname === "/" ? "page" : undefined}
@@ -240,7 +240,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
             </div>
             {event && (
               <div className="border-b border-border py-3">
-                <Link
+                <Link prefetch={false}
                   href={event.href}
                   onClick={() => setOpen(false)}
                   aria-current={pathname === event.href ? "page" : undefined}
@@ -283,7 +283,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
                     <div className="overflow-hidden">
                       <div className="flex flex-col gap-1 border-l border-primary/25 pl-4">
                         {group.links.map((link) => (
-                          <Link
+                          <Link prefetch={false}
                             key={link.href}
                             href={link.href}
                             className={cn(
@@ -306,7 +306,7 @@ export function Header({ event = null }: { event?: NavEvent | null }) {
 
           <div className="space-y-3 border-t border-border p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
             <ThemeSwitcher className="w-full" />
-            <Link
+            <Link prefetch={false}
               href="/services/licensing"
               className="flex h-12 w-full items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground"
             >

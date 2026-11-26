@@ -50,7 +50,7 @@ export function HeroBackdrop() {
     <div aria-hidden className="hero-backdrop pointer-events-none absolute inset-0 -z-10 overflow-hidden">
       {/* Logo watermark — first child so every vector layer paints over it */}
       <div className="hero-logo absolute left-1/2 top-1/2 aspect-square w-[min(60vw,320px)] -translate-x-1/2 -translate-y-1/2">
-        <Image src="/logo.webp" alt="" fill sizes="320px" priority className="object-contain" />
+        <Image src="/logo.webp" unoptimized alt="" fill sizes="320px" priority className="object-contain" />
       </div>
 
       {/* Projector beams sweeping across the frame */}

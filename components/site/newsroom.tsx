@@ -66,7 +66,7 @@ function Cover({
         />
       ) : (
         <div className="grid size-full place-items-center bg-gradient-to-br from-primary/10 via-transparent to-gold/10">
-          <Image src="/logo.webp" alt="" width={96} height={96} className="size-1/4 max-w-24 object-contain opacity-60" />
+          <Image src="/logo.webp" unoptimized alt="" width={96} height={96} className="size-1/4 max-w-24 object-contain opacity-60" />
         </div>
       )}
       <div className="pointer-events-none absolute inset-0 rounded-[inherit] ring-1 ring-inset ring-foreground/10" />

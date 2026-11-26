@@ -58,6 +58,7 @@ function Cover({ article, tall = false }: { article: NewsArticle; tall?: boolean
     >
       <Image
         src="/logo.webp"
+        unoptimized
         alt=""
         width={160}
         height={160}

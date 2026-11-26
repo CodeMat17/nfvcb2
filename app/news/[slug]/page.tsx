@@ -142,6 +142,7 @@ export default async function ArticlePage({ params }: Params) {
               <div className="mx-auto grid aspect-[5/4] w-full place-items-center rounded-3xl border border-border bg-gradient-to-br from-primary/18 via-surface to-gold/12 sm:aspect-[16/9] sm:max-w-xl md:max-w-2xl lg:max-w-3xl">
                 <Image
                   src="/logo.webp"
+                  unoptimized
                   alt=""
                   width={240}
                   height={240}
